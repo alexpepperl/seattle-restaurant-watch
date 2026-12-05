@@ -4,17 +4,17 @@
     "BALLARD NORTH",
     "BALLARD SOUTH"
   ],
-  "lastCheckedAt": "2026-12-04T20:50:12.589Z",
+  "lastCheckedAt": "2026-12-05T07:44:42.994Z",
   "crime": {
     "name": "SPD approved burglary reports",
     "dataset": "tazs-3rd5",
     "status": "ok",
     "error": null,
-    "lastCheckedAt": "2026-12-04T20:50:12.589Z",
-    "lastSuccessAt": "2026-12-04T20:50:12.589Z",
+    "lastCheckedAt": "2026-12-05T07:44:42.994Z",
+    "lastSuccessAt": "2026-12-05T07:44:42.994Z",
     "sourceUpdatedAt": "2026-12-04T16:13:40.000Z",
     "metadataURL": "https://data.seattle.gov/api/views/tazs-3rd5.json",
-    "query": "neighborhood in ('BALLARD NORTH','BALLARD SOUTH') AND nibrs_offense_code='220' AND ((offense_date >= '2025-01-01T00:00:00' AND offense_date < '2026-12-05T00:00:00') OR (offense_date is null AND report_date_time >= '2025-01-01T00:00:00' AND report_date_time < '2026-12-05T00:00:00'))",
+    "query": "neighborhood in ('BALLARD NORTH','BALLARD SOUTH') AND nibrs_offense_code='220' AND ((offense_date >= '2025-01-01T00:00:00' AND offense_date < '2026-12-06T00:00:00') OR (offense_date is null AND report_date_time >= '2025-01-01T00:00:00' AND report_date_time < '2026-12-06T00:00:00'))",
     "sourceRowCount": 1039,
     "records": [
       {
@@ -25844,13 +25844,85 @@
     "dataset": "33kz-ixgy",
     "status": "ok",
     "error": null,
-    "lastCheckedAt": "2026-12-04T20:50:12.589Z",
-    "lastSuccessAt": "2026-12-04T20:50:12.589Z",
-    "sourceUpdatedAt": "2026-12-04T03:21:55.000Z",
+    "lastCheckedAt": "2026-12-05T07:44:42.994Z",
+    "lastSuccessAt": "2026-12-05T07:44:42.994Z",
+    "sourceUpdatedAt": "2026-12-04T23:14:46.000Z",
     "metadataURL": "https://data.seattle.gov/api/views/33kz-ixgy.json",
-    "query": "dispatch_neighborhood in ('BALLARD NORTH','BALLARD SOUTH') AND cad_event_original_time_queued >= '2025-01-01T00:00:00' AND cad_event_original_time_queued < '2026-12-05T00:00:00' AND (upper(initial_call_type) like '%BURGL%' OR upper(final_call_type) like '%BURGL%')",
-    "sourceRowCount": 734,
+    "query": "dispatch_neighborhood in ('BALLARD NORTH','BALLARD SOUTH') AND cad_event_original_time_queued >= '2025-01-01T00:00:00' AND cad_event_original_time_queued < '2026-12-06T00:00:00' AND (upper(initial_call_type) like '%BURGL%' OR upper(final_call_type) like '%BURGL%')",
+    "sourceRowCount": 737,
     "records": [
+      {
+        "id": "2026000355430",
+        "start": "2026-12-01",
+        "end": "2026-12-01",
+        "queuedAt": "2026-12-01T07:20:10.000",
+        "dateBasis": "Call queued date · not a verified offense date",
+        "neighborhoods": [
+          "BALLARD NORTH"
+        ],
+        "beats": [
+          "J2"
+        ],
+        "initialTypes": [
+          "TRU - RESIDENTIAL BURGLARY"
+        ],
+        "finalTypes": [
+          "BURGLARY - NON RESIDENTIAL/COMMERCIAL"
+        ],
+        "clearances": [
+          "REPORT WRITTEN (NO ARREST)"
+        ],
+        "commercial": true,
+        "sourceURL": "https://data.seattle.gov/resource/33kz-ixgy.json?%24where=cad_event_number%3D%272026000355430%27&%24select=cad_event_number%2Ccad_event_original_time_queued%2Cinitial_call_type%2Cfinal_call_type%2Ccad_event_clearance_description%2Cdispatch_neighborhood%2Cdispatch_beat"
+      },
+      {
+        "id": "2026000355936",
+        "start": "2026-12-01",
+        "end": "2026-12-01",
+        "queuedAt": "2026-12-01T16:02:07.000",
+        "dateBasis": "Call queued date · not a verified offense date",
+        "neighborhoods": [
+          "BALLARD SOUTH"
+        ],
+        "beats": [
+          "B1"
+        ],
+        "initialTypes": [
+          "OPEN - BUILDING, DOOR, ETC."
+        ],
+        "finalTypes": [
+          "BURGLARY - NON RESIDENTIAL/COMMERCIAL"
+        ],
+        "clearances": [
+          "REPORT WRITTEN (NO ARREST)"
+        ],
+        "commercial": true,
+        "sourceURL": "https://data.seattle.gov/resource/33kz-ixgy.json?%24where=cad_event_number%3D%272026000355936%27&%24select=cad_event_number%2Ccad_event_original_time_queued%2Cinitial_call_type%2Cfinal_call_type%2Ccad_event_clearance_description%2Cdispatch_neighborhood%2Cdispatch_beat"
+      },
+      {
+        "id": "2026000356204",
+        "start": "2026-12-01",
+        "end": "2026-12-01",
+        "queuedAt": "2026-12-01T20:51:51.000",
+        "dateBasis": "Call queued date · not a verified offense date",
+        "neighborhoods": [
+          "BALLARD SOUTH"
+        ],
+        "beats": [
+          "B1"
+        ],
+        "initialTypes": [
+          "BURG - COMM BURGLARY"
+        ],
+        "finalTypes": [
+          "SUSPICIOUS CIRCUM. - SUSPICIOUS PERSON"
+        ],
+        "clearances": [
+          "FALSE COMPLAINT/UNFOUNDED"
+        ],
+        "commercial": false,
+        "sourceURL": "https://data.seattle.gov/resource/33kz-ixgy.json?%24where=cad_event_number%3D%272026000356204%27&%24select=cad_event_number%2Ccad_event_original_time_queued%2Cinitial_call_type%2Cfinal_call_type%2Ccad_event_clearance_description%2Cdispatch_neighborhood%2Cdispatch_beat"
+      },
       {
         "id": "2026000355207",
         "start": "2026-11-30",
