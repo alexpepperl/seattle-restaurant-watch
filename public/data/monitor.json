@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-21T05:39:36.050Z",
+  "lastCheckedAt": "2026-12-21T15:17:34.334Z",
   "feeds": [
     {
       "id": "my-ballard",
@@ -43,7 +43,7 @@
       "url": "https://spdblotter.seattle.gov/feed/",
       "ballardOnly": true,
       "status": "ok",
-      "lastSuccessAt": "2026-12-21T05:39:36.050Z",
+      "lastSuccessAt": "2026-12-21T15:17:34.334Z",
       "error": null,
       "warnings": []
     },
@@ -53,7 +53,7 @@
       "url": "https://www.king5.com/feeds/syndication/rss/news/local",
       "ballardOnly": true,
       "status": "ok",
-      "lastSuccessAt": "2026-12-21T05:39:36.050Z",
+      "lastSuccessAt": "2026-12-21T15:17:34.334Z",
       "error": null,
       "warnings": []
     },
@@ -63,7 +63,7 @@
       "url": "https://www.fox13seattle.com/rss/category/news",
       "ballardOnly": true,
       "status": "ok",
-      "lastSuccessAt": "2026-12-21T05:39:36.050Z",
+      "lastSuccessAt": "2026-12-21T15:17:34.334Z",
       "error": null,
       "warnings": []
     },
@@ -81,9 +81,9 @@
       "id": "ballard-alliance",
       "name": "Ballard Alliance",
       "url": "https://ballardalliance.com/feed/",
-      "status": "ok",
+      "status": "error",
       "lastSuccessAt": "2026-12-21T05:39:36.050Z",
-      "error": null,
+      "error": "fetch failed",
       "warnings": []
     }
   ],
