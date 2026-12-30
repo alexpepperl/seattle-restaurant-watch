@@ -4,19 +4,44 @@
     "BALLARD NORTH",
     "BALLARD SOUTH"
   ],
-  "lastCheckedAt": "2026-12-30T06:23:29.947Z",
+  "lastCheckedAt": "2026-12-30T19:30:21.088Z",
   "crime": {
     "name": "SPD approved burglary reports",
     "dataset": "tazs-3rd5",
     "status": "ok",
     "error": null,
-    "lastCheckedAt": "2026-12-30T06:23:29.947Z",
-    "lastSuccessAt": "2026-12-30T06:23:29.947Z",
-    "sourceUpdatedAt": "2026-12-29T16:13:20.000Z",
+    "lastCheckedAt": "2026-12-30T19:30:21.088Z",
+    "lastSuccessAt": "2026-12-30T19:30:21.088Z",
+    "sourceUpdatedAt": "2026-12-30T17:19:58.000Z",
     "metadataURL": "https://data.seattle.gov/api/views/tazs-3rd5.json",
     "query": "neighborhood in ('BALLARD NORTH','BALLARD SOUTH') AND nibrs_offense_code='220' AND ((offense_date >= '2025-01-01T00:00:00' AND offense_date < '2026-12-31T00:00:00') OR (offense_date is null AND report_date_time >= '2025-01-01T00:00:00' AND report_date_time < '2026-12-31T00:00:00'))",
-    "sourceRowCount": 1072,
+    "sourceRowCount": 1077,
     "records": [
+      {
+        "id": "2026-383104",
+        "start": "2026-12-29",
+        "end": "2026-12-29",
+        "dateBasis": "Offense date",
+        "reportedAt": "2026-12-29T03:21:41.000",
+        "offenseIds": [
+          "76346392787"
+        ],
+        "neighborhoods": [
+          "BALLARD SOUTH"
+        ],
+        "beats": [
+          "B1"
+        ],
+        "blocks": [
+          "17XX BLOCK OF NW MARKET ST"
+        ],
+        "point": [
+          47.66867414,
+          -122.380963499999
+        ],
+        "classification": "Burglary / Breaking & Entering · premises type not supplied",
+        "sourceURL": "https://data.seattle.gov/resource/tazs-3rd5.json?%24where=report_number%3D%272026-383104%27&%24select=report_number%2Coffense_id%2Coffense_date%2Creport_date_time%2Cblock_address%2Clatitude%2Clongitude%2Cneighborhood%2Cbeat%2Cnibrs_offense_code"
+      },
       {
         "id": "2026-382095",
         "start": "2026-12-28",
@@ -43,6 +68,56 @@
         "sourceURL": "https://data.seattle.gov/resource/tazs-3rd5.json?%24where=report_number%3D%272026-382095%27&%24select=report_number%2Coffense_id%2Coffense_date%2Creport_date_time%2Cblock_address%2Clatitude%2Clongitude%2Cneighborhood%2Cbeat%2Cnibrs_offense_code"
       },
       {
+        "id": "2026-382924",
+        "start": "2026-12-28",
+        "end": "2026-12-28",
+        "dateBasis": "Offense date",
+        "reportedAt": "2026-12-29T02:51:24.000",
+        "offenseIds": [
+          "76345720502"
+        ],
+        "neighborhoods": [
+          "BALLARD SOUTH"
+        ],
+        "beats": [
+          "B2"
+        ],
+        "blocks": [
+          "9XX BLOCK OF NW 45TH ST"
+        ],
+        "point": [
+          47.66146818,
+          -122.369692500566
+        ],
+        "classification": "Burglary / Breaking & Entering · premises type not supplied",
+        "sourceURL": "https://data.seattle.gov/resource/tazs-3rd5.json?%24where=report_number%3D%272026-382924%27&%24select=report_number%2Coffense_id%2Coffense_date%2Creport_date_time%2Cblock_address%2Clatitude%2Clongitude%2Cneighborhood%2Cbeat%2Cnibrs_offense_code"
+      },
+      {
+        "id": "2026-923533",
+        "start": "2026-12-26",
+        "end": "2026-12-26",
+        "dateBasis": "Offense date",
+        "reportedAt": "2026-12-28T22:36:54.000",
+        "offenseIds": [
+          "76342496177"
+        ],
+        "neighborhoods": [
+          "BALLARD SOUTH"
+        ],
+        "beats": [
+          "B1"
+        ],
+        "blocks": [
+          "28XX BLOCK OF NW MARKET ST"
+        ],
+        "point": [
+          47.66865139,
+          -122.393683647189
+        ],
+        "classification": "Burglary / Breaking & Entering · premises type not supplied",
+        "sourceURL": "https://data.seattle.gov/resource/tazs-3rd5.json?%24where=report_number%3D%272026-923533%27&%24select=report_number%2Coffense_id%2Coffense_date%2Creport_date_time%2Cblock_address%2Clatitude%2Clongitude%2Cneighborhood%2Cbeat%2Cnibrs_offense_code"
+      },
+      {
         "id": "2026-380020",
         "start": "2026-12-25",
         "end": "2026-12-25",
@@ -66,6 +141,31 @@
         ],
         "classification": "Burglary / Breaking & Entering · premises type not supplied",
         "sourceURL": "https://data.seattle.gov/resource/tazs-3rd5.json?%24where=report_number%3D%272026-380020%27&%24select=report_number%2Coffense_id%2Coffense_date%2Creport_date_time%2Cblock_address%2Clatitude%2Clongitude%2Cneighborhood%2Cbeat%2Cnibrs_offense_code"
+      },
+      {
+        "id": "2026-380983",
+        "start": "2026-12-25",
+        "end": "2026-12-25",
+        "dateBasis": "Offense date",
+        "reportedAt": "2026-12-27T06:06:45.000",
+        "offenseIds": [
+          "76318675624"
+        ],
+        "neighborhoods": [
+          "BALLARD NORTH"
+        ],
+        "beats": [
+          "J2"
+        ],
+        "blocks": [
+          "75XX BLOCK OF 12TH AVE NW"
+        ],
+        "point": [
+          47.68416325,
+          -122.371437461553
+        ],
+        "classification": "Burglary / Breaking & Entering · premises type not supplied",
+        "sourceURL": "https://data.seattle.gov/resource/tazs-3rd5.json?%24where=report_number%3D%272026-380983%27&%24select=report_number%2Coffense_id%2Coffense_date%2Creport_date_time%2Cblock_address%2Clatitude%2Clongitude%2Cneighborhood%2Cbeat%2Cnibrs_offense_code"
       },
       {
         "id": "2026-923470",
@@ -341,6 +441,31 @@
         ],
         "classification": "Burglary / Breaking & Entering · premises type not supplied",
         "sourceURL": "https://data.seattle.gov/resource/tazs-3rd5.json?%24where=report_number%3D%272026-923268%27&%24select=report_number%2Coffense_id%2Coffense_date%2Creport_date_time%2Cblock_address%2Clatitude%2Clongitude%2Cneighborhood%2Cbeat%2Cnibrs_offense_code"
+      },
+      {
+        "id": "2026-923588",
+        "start": "2026-12-20",
+        "end": "2026-12-20",
+        "dateBasis": "Offense date",
+        "reportedAt": "2026-12-29T17:46:19.000",
+        "offenseIds": [
+          "76358400724"
+        ],
+        "neighborhoods": [
+          "BALLARD SOUTH"
+        ],
+        "beats": [
+          "B1"
+        ],
+        "blocks": [
+          "15XX BLOCK OF NW 56TH ST"
+        ],
+        "point": [
+          47.66944418,
+          -122.37754872759
+        ],
+        "classification": "Burglary / Breaking & Entering · premises type not supplied",
+        "sourceURL": "https://data.seattle.gov/resource/tazs-3rd5.json?%24where=report_number%3D%272026-923588%27&%24select=report_number%2Coffense_id%2Coffense_date%2Creport_date_time%2Cblock_address%2Clatitude%2Clongitude%2Cneighborhood%2Cbeat%2Cnibrs_offense_code"
       },
       {
         "id": "2026-373156",
@@ -26669,8 +26794,8 @@
     "dataset": "33kz-ixgy",
     "status": "ok",
     "error": null,
-    "lastCheckedAt": "2026-12-30T06:23:29.947Z",
-    "lastSuccessAt": "2026-12-30T06:23:29.947Z",
+    "lastCheckedAt": "2026-12-30T19:30:21.088Z",
+    "lastSuccessAt": "2026-12-30T19:30:21.088Z",
     "sourceUpdatedAt": "2026-12-28T21:30:52.000Z",
     "metadataURL": "https://data.seattle.gov/api/views/33kz-ixgy.json",
     "query": "dispatch_neighborhood in ('BALLARD NORTH','BALLARD SOUTH') AND cad_event_original_time_queued >= '2025-01-01T00:00:00' AND cad_event_original_time_queued < '2026-12-31T00:00:00' AND (upper(initial_call_type) like '%BURGL%' OR upper(final_call_type) like '%BURGL%')",
